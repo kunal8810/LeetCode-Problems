@@ -292,6 +292,7 @@
 | [0301-remove-invalid-parentheses](https://github.com/kunalsrivastava8810/LeetCode-Problems/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/kunalsrivastava8810/LeetCode-Problems/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/kunalsrivastava9354/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kunalsrivastava9354/LeetCode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/kunalsrivastava9354/LeetCode-Problems/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/kunalsrivastava9354/LeetCode-Problems/tree/master/1267-count-servers-that-communicate) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/kunalsrivastava8810/LeetCode-Problems/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -346,6 +347,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kunalsrivastava9354/LeetCode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/kunalsrivastava9354/LeetCode-Problems/tree/master/2076-process-restricted-friend-requests) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/kunalsrivastava8810/LeetCode-Problems/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/kunalsrivastava8810/LeetCode-Problems/tree/master/2685-count-the-number-of-complete-components) |
@@ -396,11 +398,13 @@
 ## Topological Sort
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kunalsrivastava9354/LeetCode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3620-network-recovery-pathways](https://github.com/kunalsrivastava8810/LeetCode-Problems/tree/master/3620-network-recovery-pathways) |
 ## Depth-First Search
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/kunalsrivastava9354/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kunalsrivastava9354/LeetCode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/kunalsrivastava9354/LeetCode-Problems/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/kunalsrivastava9354/LeetCode-Problems/tree/master/1267-count-servers-that-communicate) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/kunalsrivastava8810/LeetCode-Problems/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -730,5 +734,9 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/kunalsrivastava9354/LeetCode-Problems/tree/master/1201-ugly-number-iii) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kunalsrivastava9354/LeetCode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
 
